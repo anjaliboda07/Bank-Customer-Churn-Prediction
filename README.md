@@ -1,9 +1,20 @@
+# Bank Customer Churn Prediction
+
 ## Project Overview
 
-This project explores machine learning techniques for predicting
-customer churn in the banking sector.
+This project uses machine learning techniques to predict whether
+a bank customer is likely to churn.
 
-## Technologies Used
+## Objectives
+
+- Analyze customer data
+- Perform data preprocessing
+- Explore customer churn patterns
+- Handle class imbalance
+- Train classification models
+- Evaluate model performance
+
+## Technologies
 
 - Python
 - Pandas
@@ -13,24 +24,26 @@ customer churn in the banking sector.
 - Scikit-learn
 - Imbalanced-learn
 
-## Machine Learning Workflow
-
-- Data preprocessing
-- Exploratory data analysis
-- Feature engineering
-- Handling class imbalance using SMOTE
-- Classification model training
-- Model evaluation
-
-## Models
+## Machine Learning Models
 
 - Logistic Regression
 - Decision Tree
 - K-Nearest Neighbors
 - Random Forest
 
-## How to Run
+## Workflow
 
-1. Install the required Python libraries.
-2. Open the Jupyter Notebook.
-3. Run the cells sequentially.
+1. Data preprocessing
+2. Exploratory Data Analysis
+3. Feature engineering
+4. Handling class imbalance using SMOTE
+5. Model training
+6. Model evaluation
+
+## Evaluation Metrics
+
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- Confusion Matrix
